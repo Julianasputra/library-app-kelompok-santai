@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk Perpustakaan</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div id="login-screen">
+    <div id="shelves" aria-hidden="true"></div>
+    <div id="glow"></div><div id="lamp"></div>
+    <div id="flip">
+      <div id="flip-inner">
+    <form id="login" class="glass face">
+      <h1>Masuk Perpustakaan</h1>
+      <input name="username" placeholder="Nama pengguna" aria-label="Nama pengguna" required>
+      <input name="password" type="password" placeholder="Kata sandi" aria-label="Kata sandi" required>
+      <button class="primary">Masuk</button>
+      <p>Belum punya akun? <button type="button" class="link" data-flip>Daftar</button></p>
+      <p>Lupa kata sandi? Hubungi pustakawan.</p>
+    </form>
+      <form id="register" class="glass face back" inert>
+        <h1>Daftar Anggota</h1>
+          <input name="name" type="text" placeholder="Nama lengkap" aria-label="Nama lengkap" required>
+          <input name="phone" type="tel" placeholder="Nomor telepon" aria-label="Nomor telepon" required>
+          <input name="username" type="text" placeholder="Nama pengguna" aria-label="Nama pengguna" required>
+          <input name="password" type="password" placeholder="Kata sandi" aria-label="Kata sandi" required>
+        <button class="primary">Daftar</button>
+        <p>Sudah punya akun? <button type="button" class="link" data-flip>Masuk</button></p>
+      </form>
+      </div>
+    </div>
+  </div>
+
+  <dialog id="kartu" aria-labelledby="kartu-judul">
+    <h3 id="kartu-judul">Kartu Anggota Perpustakaan</h3>
+    <dl>
+      <dt>Nomor</dt><dd id="k-id"></dd>
+      <dt>Nama</dt><dd id="k-name"></dd>
+      <dt>Nama pengguna</dt><dd id="k-user"></dd>
+      <dt>Tanggal daftar</dt><dd id="k-date"></dd>
+    </dl>
+    <div class="stamp">TERDAFTAR</div>
+    <form method="dialog"><button autofocus>Masuk sekarang</button></form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="/static/js/transisi.js"></script>
+  <script src="/static/js/validasi.js"></script>
+  <script src="/static/js/login.js"></script>
+</body>
+</html>
